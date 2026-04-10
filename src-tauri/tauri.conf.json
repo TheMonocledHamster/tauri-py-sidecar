@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Portfolio Desk",
+  "version": "0.1.0",
+  "identifier": "com.example.portfoliodesk",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Portfolio Desk",
+        "width": 1440,
+        "height": 980,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app", "appimage", "deb", "dmg", "msi", "nsis"],
+    "externalBin": ["binaries/portfolio-backend"]
+  }
+}

@@ -1,0 +1,22 @@
+date,account,symbol,asset_class,type,quantity,price,amount,fee
+2024-09-01,Brokerage,,,DEPOSIT,0,0,90000,0
+2024-09-01,Retirement,,,DEPOSIT,0,0,45000,0
+2024-09-03,Brokerage,VOO,ETF,BUY,80,451.20,0,8
+2024-09-06,Retirement,BND,Fixed Income,BUY,150,71.40,0,6
+2024-09-12,Brokerage,AAPL,Equity,BUY,50,185.40,0,6
+2024-10-02,Brokerage,MSFT,Equity,BUY,25,410.10,0,6
+2024-10-20,Brokerage,NVDA,Equity,BUY,40,126.20,0,6
+2024-11-04,Brokerage,VOO,ETF,BUY,20,466.80,0,6
+2024-11-18,Retirement,AAPL,Equity,BUY,30,152.80,0,5
+2024-12-04,Brokerage,NVDA,Equity,BUY,35,138.40,0,6
+2024-12-16,Brokerage,MSFT,Equity,BUY,20,431.50,0,6
+2025-01-09,Brokerage,NVDA,Equity,SELL,10,165.40,0,6
+2025-01-15,Brokerage,AAPL,Equity,DIVIDEND,0,0,42,0
+2025-02-07,Brokerage,VOO,ETF,BUY,20,474.00,0,6
+2025-02-14,Cash Reserve,,,DEPOSIT,0,0,6100,0
+2025-02-21,Brokerage,NVDA,Equity,BUY,30,179.50,0,6
+2025-03-12,Brokerage,VOO,ETF,BUY,10,472.40,0,5
+2025-03-28,Brokerage,AAPL,Equity,DIVIDEND,0,0,56,0
+2025-04-02,Brokerage,NVDA,Equity,BUY,12,181.20,0,6
+2025-04-04,Brokerage,MSFT,Equity,BUY,5,415.20,0,6
+2025-04-08,Cash Reserve,,,DEPOSIT,0,0,30000,0
