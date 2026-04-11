@@ -36,6 +36,9 @@ def main() -> int:
         str(BACKEND_DIR / "portfolio_backend" / "main.py"),
     ]
 
+    if sys.platform.startswith("win"):
+        command.insert(5, "--noconsole")
+
     subprocess.run(command, cwd=BACKEND_DIR, check=True)
 
     built_executable = DIST_DIR / (

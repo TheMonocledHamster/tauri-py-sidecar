@@ -1,0 +1,18 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="signal-bg" x1="70" y1="46" x2="434" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08111F"/>
+      <stop offset="0.52" stop-color="#0F1728"/>
+      <stop offset="1" stop-color="#111D33"/>
+    </linearGradient>
+    <linearGradient id="signal-line" x1="151" y1="281" x2="356" y2="187" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5FE49A"/>
+      <stop offset="1" stop-color="#0F9D58"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="28" y="28" width="456" height="456" rx="108" fill="url(#signal-bg)"/>
+  <path d="M155 111H264C339.111 111 400 171.889 400 247C400 322.111 339.111 383 264 383H223V333H262C309.496 333 348 294.496 348 247C348 199.504 309.496 161 262 161H206V404H155V111Z" fill="#F4F7FB"/>
+  <path d="M141 307C161.122 286.814 183.907 271.938 209.354 262.372C238.108 251.568 268.681 246.167 301.074 246.167C315.739 246.167 330.38 247.778 345 251L309.5 278.5" stroke="url(#signal-line)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="345" cy="251" r="18" fill="#7DB1FF"/>
+</svg>

@@ -26,10 +26,17 @@ export function usePortfolioData() {
         }
       } catch (error) {
         if (active) {
+          const message =
+            error instanceof Error
+              ? error.message
+              : typeof error === "string"
+                ? error
+                : JSON.stringify(error);
+
           setState({
             data: null,
             loading: false,
-            error: error instanceof Error ? error.message : "Unknown backend error"
+            error: message || "Unknown backend error"
           });
         }
       }

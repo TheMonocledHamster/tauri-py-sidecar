@@ -64,7 +64,25 @@ Then build the desktop app:
 npm run tauri:build
 ```
 
+### Windows portable package
+
+For Windows, use:
+
+```bat
+build-portable-exe.bat
+```
+
+Despite the historical script name, this now produces a real portable folder and a `.zip` archive in `executables/` instead of a self-extracting `.exe`.
+
+The portable package contains:
+
+- `portfolio-desk.exe`
+- `portfolio-backend.exe`
+- `_up_/sample-data/`
+
+Extract the zip and run `portfolio-desk.exe` from the extracted folder. This preserves the runtime layout that the Tauri app and bundled Python sidecar expect on Windows.
+
 ## Notes
 
 - The checked-in repo contains the full scaffold, but this environment did not have Node.js or Polars installed, so dependency installation and runtime verification still need to be completed locally.
-- `scripts/build_sidecar.py` currently uses PyInstaller `--onefile` because it maps cleanly to Tauri `externalBin`. If Polars packaging needs a less aggressive layout on a target OS, the next step is to switch that platform to a resource-backed directory bundle instead of `externalBin`.
+- `scripts/build_sidecar.py` currently uses PyInstaller `--onefile` because it maps cleanly to Tauri `externalBin`. If Windows packaging remains fragile, the next step is to switch that platform to a resource-backed directory bundle or `--onedir` sidecar layout instead of another self-extracting wrapper.

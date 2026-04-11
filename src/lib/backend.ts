@@ -21,7 +21,19 @@ async function invokeSidecar<T>(request: BackendRequest): Promise<T> {
   ]);
   const result = await command.execute();
   const stdout = typeof result.stdout === "string" ? result.stdout.trim() : "";
-  const parsed = JSON.parse(stdout) as BackendResponse<T>;
+  const stderr = typeof result.stderr === "string" ? result.stderr.trim() : "";
+
+  if (!stdout) {
+    throw new Error(stderr || "Backend returned no output");
+  }
+
+  let parsed: BackendResponse<T>;
+
+  try {
+    parsed = JSON.parse(stdout) as BackendResponse<T>;
+  } catch {
+    throw new Error(stderr || stdout || "Backend returned invalid JSON");
+  }
 
   if (!parsed.ok || parsed.data === undefined) {
     throw new Error(parsed.error ?? "Backend command failed");

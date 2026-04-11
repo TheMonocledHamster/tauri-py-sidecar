@@ -1,0 +1,20 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="steady-bg" x1="64" y1="52" x2="448" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08111F"/>
+      <stop offset="0.52" stop-color="#0F1728"/>
+      <stop offset="1" stop-color="#111D33"/>
+    </linearGradient>
+    <linearGradient id="steady-accent" x1="176" y1="154" x2="331" y2="357" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7DB1FF"/>
+      <stop offset="1" stop-color="#2D7FF9"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="28" y="28" width="456" height="456" rx="108" fill="url(#steady-bg)"/>
+  <rect x="88" y="338" width="44" height="78" rx="18" fill="#F4F7FB" fill-opacity="0.88"/>
+  <rect x="156" y="286" width="44" height="130" rx="18" fill="#F4F7FB" fill-opacity="0.88"/>
+  <rect x="224" y="230" width="44" height="186" rx="18" fill="#F4F7FB" fill-opacity="0.88"/>
+  <rect x="292" y="174" width="44" height="242" rx="18" fill="url(#steady-accent)"/>
+  <path d="M146 137C146 118.222 161.222 103 180 103H262C333.797 103 392 161.203 392 233C392 304.797 333.797 363 262 363H238V311H260C302.526 311 337 276.526 337 234C337 191.474 302.526 157 260 157H198V416H146V137Z" fill="#F4F7FB"/>
+</svg>
