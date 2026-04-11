@@ -1,8 +1,7 @@
 # Portfolio Desk
 
-## One-shot with Codex, trash docs, trashier code (human-written line)
-
 Sample desktop portfolio dashboard built with Tauri, React, and a bundled Python Polars sidecar.
+One-shot with Codex, trash docs, trashier code. [human-written line]
 
 ## Architecture
 
